@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #5f86a6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container utama */
+.wrapper {
+    width: 900px;
+    background-color: #e9e9e9;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+.header{
+  background:#E2D800;
+  height:80px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.header::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:10px;
+  background:#E2D800;
+}
+
+.header::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:10px;
+  background-image: radial-gradient(circle,#4D83AA 51%,transparent 36%);
+  background-size:20px 10px;
+  background-repeat:repeat;
+}
+
+/* Container form */
+.form-container {
+    padding: 60px 100px;
+    text-align: center;
+}
+
+.form-container h1 {
+    margin-bottom: 40px;
+    color: #2c3e50;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+/* Row form */
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.label-box {
+    width: 200px;
+    background-color: #9ec3d9;
+    padding: 12px;
+    border-radius: 8px 0 0 8px;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.form-row input[type="text"],
+.form-row input[type="password"] {
+    flex: 1;
+    padding: 12px;
+    border: 2px dashed #9ec3d9;
+    border-radius: 0 8px 8px 0;
+    outline: none;
+    background-color: #f7fbff;
+}
+
+/* Remember Me */
+.remember {
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.remember label {
+    font-size: 14px;
+    color: #2c3e50;
+}
+
+.remember input {
+    margin-right: 5px;
+}
+
+/* Submit button */
+.submit-row {
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+button {
+    background-color: #4f7fa0;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #3e6d8c;
+}
