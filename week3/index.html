@@ -1,0 +1,38 @@
+<!-- saya mengerjakan tugas ini sendiri tanpa melakukan kecurangan seperti menggunakan, 
+ mendupliaksi kode perogram kode program yang ada. jia saya melakukan kecurangan dalam perngerjaan tugas ini
+  maka saya siap menerima sanksi atau hukuman dari dari dosen mata kuliah dan tuhan / allah  swt -->
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+    <button onclick="increaseCounter()">Click me!</button>
+
+    <p id="result"></p>
+    <p>Click the button to see the counter increase.</p>
+    <p>Close the browser tab (or window), and try again, and the counter is reset.</p>
+</div>
+<script>
+    let count = localStorage.getItem("clickCount");
+
+    if (count === null) {
+        count = 0;
+    }
+    // document.getElementById("result").innerText =
+    //     "You have clicked the button " + count + " time(s) in this session.";
+
+    function increaseCounter() {
+        count++;
+        localStorage.setItem("clickCount", count);
+
+        document.getElementById("result").innerText =
+            "You have clicked the button " + count + " time(s) in this session.";
+    }
+</script>
+</body>
+</html>
